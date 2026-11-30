@@ -1,6 +1,55 @@
 <!DOCTYPE html>
 <html>
+<style>
+    .gallery-panel-cell {
+        position: relative;
+        width: 50%;
+        vertical-align: とp;
+        text-align: center;
+    }
 
+    .gallery-panel {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        text-align: center;
+        text-decoration: none;
+    }
+
+    .gallery-panel img {
+       display: block;
+        width: 260px;
+        height: 300px;
+        max-width: 100%;
+        box-sizing: border-box;
+        object-fit: contain;
+        object-position: center;
+        margin: 0 auto;
+        flex-shrink: 0;
+    }
+
+    .gallery-panel h2 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .gallery-panel::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+    }
+
+    .gallery-panel:hover h2,
+    .gallery-panel:focus-visible h2 {
+        text-decoration: underline;
+    }
+
+    .gallery-panel:focus-visible::after {
+        outline: 2px solid currentColor;
+        outline-offset: -2px;
+    }
+</style>
 <head>
     <meta charset="UTF-8">
     <title>鳴門教育大学情報遺産ギャラリー</title>
@@ -18,13 +67,13 @@
 <tr>
     <td class="gallery-panel-cell">
       <a class="gallery-panel" href="search-target.html">
-        <img src="images/情報遺産ギャラリー展示物-画像.bmp" border="5" width="48%" alt="">
+        <img src="images/情報遺産ギャラリー展示物-画像.bmp" border="5" width="" alt="">
         <h2><font color="red">カメラで見る（AR体験）</font></h2>
       </a>
     </td>
     <td class="gallery-panel-cell">
       <a class="gallery-panel" href="search-contents.html">
-        <img src="images/情報遺産ギャラリー展示物-リスト.bmp" border="5" width="26%" alt="">
+        <img src="images/情報遺産ギャラリー展示物-リスト.bmp" border="5" width="" alt="">
         <h2><font color="red">一覧から見る（展示物解説）</font></h2>
       </a>
     </td>
