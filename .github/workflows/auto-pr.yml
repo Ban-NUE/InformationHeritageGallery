@@ -6,7 +6,7 @@ on:
       - main
 
 permissions:
-  contents: read
+  contents: write
   pull-requests: write
 
 jobs:
@@ -49,6 +49,7 @@ jobs:
               core.info(`Created PR: #${pr.number}`);
             }
 
+            try {
             await github.graphql(`
               mutation($pullRequestId: ID!) {
                 enablePullRequestAutoMerge(input: {
@@ -63,3 +64,6 @@ jobs:
             `, {
               pullRequestId: pr.node_id
             });
+            } catch (error) {
+              core.warning(`Could not enable auto-merge: ${error.message}`);
+            }
