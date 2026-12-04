@@ -1,4 +1,4 @@
-name: Auto-merge team pull requests
+name: Auto-merge owner and team pull requests
 
 on:
   pull_request_target:
@@ -15,7 +15,7 @@ permissions: {}
 
 jobs:
   auto-merge:
-    name: Enable auto-merge for a team PR
+    name: Enable auto-merge for an owner or team PR
     if: >-
       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
       (github.event_name == 'pull_request_target' &&
@@ -41,7 +41,7 @@ jobs:
           permission-pull-requests: write
           permission-members: read
 
-      - name: Check the current PR, author's team and repository access
+      - name: Check the current PR, author's organization role, team and repository access
         id: eligible
         env:
           TEAM_SLUG: ${{ vars.AUTO_MERGE_TEAM_SLUG }}
@@ -51,9 +51,8 @@ jobs:
           script: |
             const { owner, repo } = context.repo;
             const number = Number(process.env.PR_NUMBER);
-            const team = process.env.TEAM_SLUG?.trim();
-            if (!Number.isSafeInteger(number) || number < 1 || !team) {
-              throw new Error('Set a positive PR number and AUTO_MERGE_TEAM_SLUG.');
+            if (!Number.isSafeInteger(number) || number < 1) {
+              throw new Error('Set a positive PR number.');
             }
 
             const { data: pr } = await github.rest.pulls.get({ owner, repo, pull_number: number });
@@ -63,26 +62,45 @@ jobs:
               return;
             }
 
-            // A missing team is a configuration error. A missing membership is a normal skip.
-            const teamParameters = { org: owner, team_slug: team };
-            await github.rest.teams.getByName(teamParameters);
+            async function activeMembership(request) {
+              try {
+                const { data } = await request;
+                return data.state === 'active' ? data : null;
+              } catch (error) {
+                if (error.status !== 404) throw error;
+                return null;
+              }
+            }
+
             const username = pr.user.login;
-            let membership;
-            try {
-              ({ data: membership } = await github.rest.teams.getMembershipForUserInOrg({
-                ...teamParameters, username
-              }));
-            } catch (error) {
-              if (error.status !== 404) throw error;
-              core.info(`${username} is not a member of ${team}.`);
+            const membership = await activeMembership(
+              github.rest.orgs.getMembershipForUser({ org: owner, username })
+            );
+            if (!membership) {
+              core.info('The PR author needs active organization membership.');
               return;
             }
             const { data: access } = await github.rest.repos.getCollaboratorPermissionLevel({
               owner, repo, username
             });
-            if (membership.state !== 'active' || !['write', 'maintain', 'admin'].includes(access.permission)) {
-              core.info('The PR author needs active team membership and write access.');
+            if (!['write', 'maintain', 'admin'].includes(access.permission)) {
+              core.info('The PR author needs write access to this repository.');
               return;
+            }
+
+            if (membership.role !== 'admin') {
+              const team = process.env.TEAM_SLUG?.trim();
+              if (!team) throw new Error('Set AUTO_MERGE_TEAM_SLUG for team pull requests.');
+              const teamParameters = { org: owner, team_slug: team };
+              // Treat a missing team as a configuration error, but a nonmember as ineligible.
+              await github.rest.teams.getByName(teamParameters);
+              const teamMembership = await activeMembership(
+                github.rest.teams.getMembershipForUserInOrg({ ...teamParameters, username })
+              );
+              if (!teamMembership) {
+                core.info(`The PR author needs active membership in ${team}.`);
+                return;
+              }
             }
 
             if (pr.auto_merge && pr.auto_merge.enabled_by?.login !== 'github-actions[bot]') {
