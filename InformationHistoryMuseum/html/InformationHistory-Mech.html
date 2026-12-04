@@ -5,15 +5,15 @@
 	<link href="../css/comhis.css" type="text/css" rel="stylesheet"/>
 	<script src="../js/museums-Mech.js"></script>
 	<title>情報遺産博物館世界地図（機械式計算器） </title>
-	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" integrity="sha256-kLaT2GOSpHechhsozzB+flnD+zUyjE2LlfWPgU04xyI=" crossorigin=""/>
-	<script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js" integrity="sha256-WBkoXOwTeyKclOHuWtc+i2uENFpDZ9YPdf5Hf+D7ewM=" crossorigin=""></script>
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 </head>
 
 <body>
 
 <!-- Site navigation menu -->
 
-<select id="category" onChange="location.href=value;" style="font-size:0.8vw;">
+<select id="category" onchange="location.href=value;" style="font-size:0.8vw;">
 	<optgroup label="情報遺産内容">
 		<option value="InformationHistory-All.html">全ての博物館</option>
 		<option value="InformationHistory-THist.html">情報史全体</option>
@@ -88,6 +88,11 @@
 
 <div id="map" style="width: 100%; height: 96%;"></div>
 
+<iframe src="../Explain-html/Explain-Mech.html" name="exp-museums" style="width: 78vw" frameborder="0"></iframe>
+
+<br>
+<A HREF="../InformationHistory.html">トップページに戻る場合はこちら</A>
+
 <script>
 	const map = L.map('map').setView([20.000, 0.09], 2);
 	const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', 	{
@@ -138,17 +143,7 @@
 	  metric: true
 	}).addTo(map);
 
-// Browser Back
-	window.location.hash="no-back";
-	window.location.hash="no-back-button";
-	window.onhashchange=function(){ window.location.hash="no-back"; }
-
 </script>
-
-<iframe src="../Explain-html/Explain-Mech.html" name="exp-museums" style="width: 78vw" frameborder="0"></iframe>
-
-<br>
-<A HREF="../InformationHistory.html">トップページに戻る場合はこちら</A>
 
 </div>
 
