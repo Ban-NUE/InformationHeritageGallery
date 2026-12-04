@@ -1,69 +1,108 @@
-name: Auto create PR on push
+name: Auto-merge team pull requests
 
 on:
-  push:
-    branches-ignore:
-      - main
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, ready_for_review, synchronize, edited]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: 'Existing pull request number'
+        required: true
+        type: number
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 jobs:
-  open-pr:
+  auto-merge:
+    name: Enable auto-merge for a team PR
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'pull_request_target' &&
+       github.event.pull_request.head.repo.full_name == github.repository &&
+       github.event.pull_request.user.type == 'User' &&
+       (github.event.action != 'edited' || github.event.changes.base != null) &&
+       !github.event.pull_request.draft)
     runs-on: ubuntu-latest
+    environment: pr-auto-merge
+    concurrency:
+      group: gallery-auto-merge-${{ github.event.pull_request.number || inputs.pr_number }}
+      cancel-in-progress: false
+    env:
+      PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
     steps:
-      - name: Create PR if missing and enable auto-merge
-        uses: actions/github-script@v7
+      - name: Create a token for this repository
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+          client-id: ${{ vars.AUTO_MERGE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.AUTO_MERGE_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+          permission-members: read
+
+      - name: Check the current PR, author's team and repository access
+        id: eligible
+        env:
+          TEAM_SLUG: ${{ vars.AUTO_MERGE_TEAM_SLUG }}
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
+        with:
+          github-token: ${{ steps.app.outputs.token }}
           script: |
-            const branch = context.ref.replace('refs/heads/', '');
-            const owner = context.repo.owner;
-            const repo = context.repo.repo;
-            const base = 'main';
-
-            const existing = await github.rest.pulls.list({
-              owner,
-              repo,
-              state: 'open',
-              head: `${owner}:${branch}`,
-              base
-            });
-
-            let pr;
-
-            if (existing.data.length > 0) {
-              pr = existing.data[0];
-              core.info(`PR already exists: #${pr.number}`);
-            } else {
-              const created = await github.rest.pulls.create({
-                owner,
-                repo,
-                title: branch,
-                head: branch,
-                base,
-                body: 'Automatically created from push.'
-              });
-              pr = created.data;
-              core.info(`Created PR: #${pr.number}`);
+            const { owner, repo } = context.repo;
+            const number = Number(process.env.PR_NUMBER);
+            const team = process.env.TEAM_SLUG?.trim();
+            if (!Number.isSafeInteger(number) || number < 1 || !team) {
+              throw new Error('Set a positive PR number and AUTO_MERGE_TEAM_SLUG.');
             }
 
+            const { data: pr } = await github.rest.pulls.get({ owner, repo, pull_number: number });
+            if (pr.state !== 'open' || pr.draft || pr.base.ref !== 'main' ||
+                pr.head.repo?.id !== pr.base.repo.id || pr.user.type !== 'User') {
+              core.info('Only open, non-draft PRs by users on a branch of this repository are eligible.');
+              return;
+            }
+
+            // A missing team is a configuration error. A missing membership is a normal skip.
+            const teamParameters = { org: owner, team_slug: team };
+            await github.rest.teams.getByName(teamParameters);
+            const username = pr.user.login;
+            let membership;
             try {
-            await github.graphql(`
-              mutation($pullRequestId: ID!) {
-                enablePullRequestAutoMerge(input: {
-                  pullRequestId: $pullRequestId,
-                  mergeMethod: SQUASH
-                }) {
-                  pullRequest {
-                    number
-                  }
-                }
-              }
-            `, {
-              pullRequestId: pr.node_id
-            });
+              ({ data: membership } = await github.rest.teams.getMembershipForUserInOrg({
+                ...teamParameters, username
+              }));
             } catch (error) {
-              core.warning(`Could not enable auto-merge: ${error.message}`);
+              if (error.status !== 404) throw error;
+              core.info(`${username} is not a member of ${team}.`);
+              return;
             }
+            const { data: access } = await github.rest.repos.getCollaboratorPermissionLevel({
+              owner, repo, username
+            });
+            if (membership.state !== 'active' || !['write', 'maintain', 'admin'].includes(access.permission)) {
+              core.info('The PR author needs active team membership and write access.');
+              return;
+            }
+
+            if (pr.auto_merge && pr.auto_merge.enabled_by?.login !== 'github-actions[bot]') {
+              core.info('Auto-merge is already enabled.');
+              return;
+            }
+            if (pr.auto_merge) {
+              // Replace a pending enrollment made by the previous workflow's GITHUB_TOKEN.
+              await github.graphql(
+                'mutation($id: ID!) { disablePullRequestAutoMerge(input: {pullRequestId: $id}) { clientMutationId } }',
+                { id: pr.node_id }
+              );
+            }
+            core.setOutput('head_sha', pr.head.sha);
+
+      - name: Merge when the branch rules are satisfied
+        if: steps.eligible.outputs.head_sha != ''
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          EXPECTED_HEAD: ${{ steps.eligible.outputs.head_sha }}
+        run: |
+          gh pr merge "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" \
+            --auto --squash --match-head-commit "$EXPECTED_HEAD"
