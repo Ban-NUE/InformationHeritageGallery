@@ -1007,8 +1007,8 @@
 		name3 : '',
 		img : 'JP-NarutoUniv.jpg',
 		dsp : '鳴門教育大学は，徳島県鳴門市鳴門町に位置する教員養成系の国立大学で，大学院から先に設置され，次に学部，さらに博士課程の順に設置された新しい構想の教育大学です。教員養成系大学としては早くから高等学校情報免許の科目を開設しており，幅広い専攻の学生が情報免許を取得しています。情報に関わる教養を身に付けるために大学内の情報基盤センターに情報遺産ギャラリーを設置しており，長年個人的に収集してきた竹簡，ユパナ，パピルス，ローマ時代の溝そろばん復元物，ネイピア棒復元物，大型上2桁・下5桁の中国そろばん，携帯用中国そろばん，翡翠中国そろばん，上1桁・下5桁の日本そろばん，上1桁・下4桁の日本そろばん，算盤玩具，磁気テープ，磁気メディア，計算尺，電卓，ミニコン用HDD，中型コンピュータ磁気ディスク装置，各種の手回し計算器，電気式計算機，各種の電卓，各種のワークステーション，PC-9801，Macintosh，各種パーソナルコンピュータ，マザーボード，HDD等を展示しています。',
-		link : 'https://www.naruto-u.ac.jp/facultystaff/kikuchi/InformationHeritageGallery/Gallery.html',
-		link2 : 'https://www.naruto-u.ac.jp/facultystaff/kikuchi/InformationHeritageGallery/search-contents.html',
+		link : 'https://www.naruto-u.ac.jp/center/it/project/InformationHeritageGallery/Gallery.html',
+		link2 : 'https://www.naruto-u.ac.jp/center/it/project/InformationHeritageGallery/search-contents.html',
 		latlon : [34.2028210996042, 134.606654179131]
 	},
 ];
