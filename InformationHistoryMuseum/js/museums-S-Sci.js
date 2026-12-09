@@ -105,7 +105,7 @@
 		name3 : '（こくりつ こうくううちゅう はくぶつかん）',
 		img : 'US-NationalAirAndSpaceMuseum.jpg',
 		dsp : '国立航空宇宙博物館は，米国首都のワシントンD.C.にあるナショナル・モール国立公園内にある，スミソニアン協会が管理・運営するスミソニアン博物館群の一つです。航空機や宇宙船に関連した収集物を展示しています。各種飛行機の開発の歴史や人類史上初めて月面着陸に成功したアポロ11号司令船，月の石，木星探査機等が展示されています。宇宙探査ではコンピュータが使われていますが，宇宙関係に特化したコンピュータ利用の展示があります。',
-		link : 'http://www.nasm.si.edu/museum/',
+		link : 'https://airandspace.si.edu/',
 		link2 : 'https://www.google.co.jp/maps/place/%E5%9B%BD%E7%AB%8B%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99%E5%8D%9A%E7%89%A9%E9%A4%A8/@38.8881601,-77.0198679,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMptDsPIuxnSz2KoFoSsN9vIJhFm3WCicQES9ZO!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMptDsPIuxnSz2KoFoSsN9vIJhFm3WCicQES9ZO%3Dw131-h86-k-no!7i9183!8i6022!4m11!1m2!2m1!1sUS+Department+of+National+Air+and+Space+Museum!3m7!1s0x89b7b7837b262421:0xf8e7c937dd8ce81b!8m2!3d38.8881601!4d-77.0198679!10e5!15sCi5VUyBEZXBhcnRtZW50IG9mIE5hdGlvbmFsIEFpciBhbmQgU3BhY2UgTXVzZXVtWjAiLnVzIGRlcGFydG1lbnQgb2YgbmF0aW9uYWwgYWlyIGFuZCBzcGFjZSBtdXNldW2SAQ9uYXRpb25hbF9tdXNldW3gAQA!16zL20vMDFnYm1j?hl=ja&entry=ttu',
 		latlon : [38.8882971846619, -77.0199528318599]
 	},
