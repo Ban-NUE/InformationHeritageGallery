@@ -60,9 +60,9 @@
 		name2 : '（きほういん しゅうしゅうかん）',
 		name3 : '',
 		img : 'JP-喜宝院蒐集館.jpg',
-		dsp : '喜宝院蒐集館は，沖縄県八重山郡竹富町竹富にある博物館で，日本最南端のお寺である喜宝院に設置された私設博物館です。館内には，古銭，古紙幣，軍用手票等の収集物が展示されていて，特に当時の藁算の現物が展示されている点で非常に価値が高くなっています。ただ，残念ながら現在は閉館していると思われます。',
+		dsp : '喜宝院蒐集館は，沖縄県八重山郡竹富町竹富にある博物館で，日本最南端のお寺である喜宝院に設置された私設博物館です。館内には，古銭，古紙幣，軍用手票等の収集物が展示されていて，特に当時の藁算の現物が展示されている点で非常に価値が高くなっています。 ',
 		link : 'https://infinity-yaeyama.okinawa/spot/kihoin',
-		link2 : 'https://www.google.co.jp/maps/place/%E5%96%9C%E5%AE%9D%E9%99%A2%E8%92%90%E9%9B%86%E9%A4%A8/@24.3316799,124.0842256,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipN-e6aRm5ULg91lso4es0jQn0XidQT4BxE-AvB6!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipN-e6aRm5ULg91lso4es0jQn0XidQT4BxE-AvB6%3Dw114-h86-k-no!7i4032!8i3024!4m7!3m6!1s0x346075c99a1ed02d:0x53bbbd250c46ebfd!8m2!3d24.3316799!4d124.0842256!10e5!16s%2Fg%2F1v82zv4b?hl=ja&entry=ttu',
+		link2 : 'https://ja.wikipedia.org/wiki/%E5%96%9C%E5%AE%9D%E9%99%A2',
 		latlon : [24.3316947440456, 124.084118739732]
 	},
 	{

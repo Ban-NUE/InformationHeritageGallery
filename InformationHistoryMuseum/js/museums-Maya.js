@@ -39,7 +39,7 @@
 		name3 : '（てんぷろ まよーる いせき）',
 		img : 'MX-MuseoDelTemploMayor.jpg',
 		dsp : 'テンプロ・マヨール遺跡は，メキシコ・メキシコシティ中心部にあり，世界遺産のメキシコシティ歴史地区に含まれていて，アステカ文明の中心都市である現在のメキシコシティで発達した遺跡です。遺跡の中に建てられている博物館にはコヨルシャウキの円板を始めとして数多くの発掘物が展示されていますが，中でも神を形作っている約7m×5mの石板が有名で，神の中央の胸の部分は空洞で，神聖なために別の場所に保管していたのではないかと言われています。',
-		link : 'https://www.templomayor.inah.gob.mx/english',
+		link : 'https://lugares.inah.gob.mx/es/node/4236',
 		link2 : 'https://www.google.co.jp/maps/place/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AD%E3%83%BB%E3%83%9E%E3%83%A8%E3%83%BC%E3%83%AB/@19.4346038,-99.131881,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipPTVUtr2zugSe0z4Vvekn3SFQseeIAvGON1QB80!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipPTVUtr2zugSe0z4Vvekn3SFQseeIAvGON1QB80%3Dw114-h86-k-no!7i3264!8i2448!4m7!3m6!1s0x85d1f92d7281d1dd:0x8c90beca651436b0!8m2!3d19.4346038!4d-99.131881!10e5!16zL20vMDZjNnRr?hl=ja&entry=ttu',
 		latlon : [19.4345997175915, -99.1318788908327]
 	},
@@ -83,7 +83,7 @@
 		name3 : '（かんくん まや ぶんめいはくぶつかん）',
 		img : 'MX-MuseoMayaDeCancunYZonaArqueologicaDeSanMiguelito.jpg',
 		dsp : 'カンクン・マヤ文明博物館は，メキシコ東部のカンクン市にあるマヤ文明に関する博物館で，マヤ文明に焦点を当てた博物館として世界最大です。遺跡であるサン・ミゲリート考古学ゾーンが隣接していて，遺跡内を歩くこともできます。ただし，大量の蚊が襲ってくるため虫除けスプレーは必須です。博物館内には，鏃，面，マヤ文字を描いた壺，マヤ文字を刻んだ石板，翡翠の装飾品，ククルカン神やジャガーの石像等のマヤ文明の発掘物を数多く展示しています。',
-		link : 'https://www.mexicoescultura.com/recinto/67185/museo-maya-de-cancun.html',
+		link : 'https://www.inah.gob.mx/museos/museo-maya-de-cancun',
 		link2 : 'https://www.google.co.jp/maps/place/Museo+Maya+de+Canc%C3%BAn+y+Zona+Arqueol%C3%B3gica+de+San+Miguelito/@21.0744798,-86.7772765,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipPCXjZWASrWOJp0_XgBmo-FLO5fUXMZ2hhPYeNb!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipPCXjZWASrWOJp0_XgBmo-FLO5fUXMZ2hhPYeNb%3Dw152-h86-k-no!7i3264!8i1836!4m7!3m6!1s0x8f4c282dfaed7c65:0x39526c9cb2c9ca0!8m2!3d21.0738258!4d-86.7771512!10e5!16s%2Fg%2F12tb859b2?hl=ja&entry=ttu',
 		latlon : [21.074524904072, -86.7771837524764]
 	},

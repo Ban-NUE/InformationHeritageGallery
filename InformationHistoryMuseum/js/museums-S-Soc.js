@@ -105,7 +105,7 @@
 		name3 : '（こくりつ こうくううちゅう はくぶつかん）',
 		img : 'US-NationalAirAndSpaceMuseum.jpg',
 		dsp : '国立航空宇宙博物館は，米国首都のワシントンD.C.にあるナショナル・モール国立公園内にある，スミソニアン協会が管理・運営するスミソニアン博物館群の一つです。航空機や宇宙船に関連した収集物を展示しています。各種飛行機の開発の歴史や人類史上初めて月面着陸に成功したアポロ11号司令船，月の石，木星探査機等が展示されています。宇宙探査ではコンピュータが使われていますが，宇宙関係に特化したコンピュータ利用の展示があります。',
-		link : 'http://www.nasm.si.edu/museum/',
+		link : 'https://airandspace.si.edu/',
 		link2 : 'https://www.google.co.jp/maps/place/%E5%9B%BD%E7%AB%8B%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99%E5%8D%9A%E7%89%A9%E9%A4%A8/@38.8881601,-77.0198679,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMptDsPIuxnSz2KoFoSsN9vIJhFm3WCicQES9ZO!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMptDsPIuxnSz2KoFoSsN9vIJhFm3WCicQES9ZO%3Dw131-h86-k-no!7i9183!8i6022!4m11!1m2!2m1!1sUS+Department+of+National+Air+and+Space+Museum!3m7!1s0x89b7b7837b262421:0xf8e7c937dd8ce81b!8m2!3d38.8881601!4d-77.0198679!10e5!15sCi5VUyBEZXBhcnRtZW50IG9mIE5hdGlvbmFsIEFpciBhbmQgU3BhY2UgTXVzZXVtWjAiLnVzIGRlcGFydG1lbnQgb2YgbmF0aW9uYWwgYWlyIGFuZCBzcGFjZSBtdXNldW2SAQ9uYXRpb25hbF9tdXNldW3gAQA!16zL20vMDFnYm1j?hl=ja&entry=ttu',
 		latlon : [38.8882971846619, -77.0199528318599]
 	},
@@ -160,7 +160,7 @@
 		name3 : '（てんぷろ まよーる いせき）',
 		img : 'MX-MuseoDelTemploMayor.jpg',
 		dsp : 'テンプロ・マヨール遺跡は，メキシコ・メキシコシティ中心部にあり，世界遺産のメキシコシティ歴史地区に含まれていて，アステカ文明の中心都市である現在のメキシコシティで発達した遺跡です。遺跡の中に建てられている博物館にはコヨルシャウキの円板を始めとして数多くの発掘物が展示されていますが，中でも神を形作っている約7m×5mの石板が有名で，神の中央の胸の部分は空洞で，神聖なために別の場所に保管していたのではないかと言われています。',
-		link : 'https://www.templomayor.inah.gob.mx/english',
+		link : 'https://lugares.inah.gob.mx/es/node/4236',
 		link2 : 'https://www.google.co.jp/maps/place/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AD%E3%83%BB%E3%83%9E%E3%83%A8%E3%83%BC%E3%83%AB/@19.4346038,-99.131881,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipPTVUtr2zugSe0z4Vvekn3SFQseeIAvGON1QB80!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipPTVUtr2zugSe0z4Vvekn3SFQseeIAvGON1QB80%3Dw114-h86-k-no!7i3264!8i2448!4m7!3m6!1s0x85d1f92d7281d1dd:0x8c90beca651436b0!8m2!3d19.4346038!4d-99.131881!10e5!16zL20vMDZjNnRr?hl=ja&entry=ttu',
 		latlon : [19.4345997175915, -99.1318788908327]
 	},
@@ -215,7 +215,7 @@
 		name3 : '（かんくん まや ぶんめいはくぶつかん）',
 		img : 'MX-MuseoMayaDeCancunYZonaArqueologicaDeSanMiguelito.jpg',
 		dsp : 'カンクン・マヤ文明博物館は，メキシコ東部のカンクン市にあるマヤ文明に関する博物館で，マヤ文明に焦点を当てた博物館として世界最大です。遺跡であるサン・ミゲリート考古学ゾーンが隣接していて，遺跡内を歩くこともできます。ただし，大量の蚊が襲ってくるため虫除けスプレーは必須です。博物館内には，鏃，面，マヤ文字を描いた壺，マヤ文字を刻んだ石板，翡翠の装飾品，ククルカン神やジャガーの石像等のマヤ文明の発掘物を数多く展示しています。',
-		link : 'https://www.mexicoescultura.com/recinto/67185/museo-maya-de-cancun.html',
+		link : 'https://www.inah.gob.mx/museos/museo-maya-de-cancun',
 		link2 : 'https://www.google.co.jp/maps/place/Museo+Maya+de+Canc%C3%BAn+y+Zona+Arqueol%C3%B3gica+de+San+Miguelito/@21.0744798,-86.7772765,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipPCXjZWASrWOJp0_XgBmo-FLO5fUXMZ2hhPYeNb!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipPCXjZWASrWOJp0_XgBmo-FLO5fUXMZ2hhPYeNb%3Dw152-h86-k-no!7i3264!8i1836!4m7!3m6!1s0x8f4c282dfaed7c65:0x39526c9cb2c9ca0!8m2!3d21.0738258!4d-86.7771512!10e5!16s%2Fg%2F12tb859b2?hl=ja&entry=ttu',
 		latlon : [21.074524904072, -86.7771837524764]
 	},
@@ -798,7 +798,7 @@
 		name3 : '（なぽり こくりつ こうこがく はくぶつかん）',
 		img : 'IT-MuseoArcheologicoNazionale.jpg',
 		dsp : 'ナポリ国立考古学博物館は，イタリア・ナポリの中央駅から西へ約2kmに位置し，イタリア南部での代表的な博物館の一つになっています。博物館には先史時代から古代後期までの考古学的な作品や工芸品である古代ギリシャの大理石像やコイン，ポンペイやエルコラーノ等から出土したタイル絵，壺，調度品等が展示されています。情報遺産として特に重要なのは，ダリウスの壺またはペルシアの壺と呼ばれる高さ約2mの大きな壺で，その側面に描かれている絵からは，テーブル（卓）の上にテーブル（表）を描いて，その上にカルクリ（小石）を並べていて，貢物の数を計算している状況が把握できます。',
-		link : 'https://mann-napoli.it/en/home-english/',
+		link : 'https://www.museoarcheologiconapoli.it/en/',
 		link2 : 'https://www.google.co.jp/maps/place/%E5%9B%BD%E7%AB%8B%E8%80%83%E5%8F%A4%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8/@40.8535985,14.2505254,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMup9ygm9lRdJgTwBcru5YiB16vRtjdTgf-eTby!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMup9ygm9lRdJgTwBcru5YiB16vRtjdTgf-eTby%3Dw114-h86-k-no!7i4000!8i3000!4m11!1m2!2m1!1sMuseo+Archeologico+Nazionale!3m7!1s0x133b0867e2c94023:0xb48ecf1589057c98!8m2!3d40.8535985!4d14.2505254!10e5!15sChxNdXNlbyBBcmNoZW9sb2dpY28gTmF6aW9uYWxlWh4iHG11c2VvIGFyY2hlb2xvZ2ljbyBuYXppb25hbGWSARVhcmNoYWVvbG9naWNhbF9tdXNldW3gAQA!16zL20vMDRfNWsy?hl=ja&entry=ttu',
 		latlon : [40.8534012719017, 14.2505849414806]
 	},
@@ -930,7 +930,7 @@
 		name3 : '(きぷろすはくぶつかん)',
 		img : 'CY-キプロス博物館.jpg',
 		dsp : 'キプロス島は英語名でヴィーナスとなるアフロディテが生まれた島として知られています。キプロス博物館にはキプロス島で発掘された遺物のみを展示しています。展示物はギリシャの影響が強いですが，アジア，ヨーロッパ，エジプトの文明の影響を受けて文化伝承が行われた特徴が出ています。',
-		link : 'http://www.culture.gov.cy/dmculture/da/da.nsf/DMLindex_gr/DMLindex_gr?OpenDocument',
+		link : 'http://www.natmuseum.org.cy/index-en.html',
 		link2 : 'https://www.google.co.jp/maps/place/%E3%82%AD%E3%83%97%E3%83%AD%E3%82%B9%E5%8D%9A%E7%89%A9%E9%A4%A8/@35.1717252,33.3557162,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMLSjxf8lpRQy6R2P_u5nyZSA7jZ-SCWj_nJJ92!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMLSjxf8lpRQy6R2P_u5nyZSA7jZ-SCWj_nJJ92%3Dw114-h86-k-no!7i4032!8i3024!4m7!3m6!1s0x14de1751bc94bcd9:0x6e455e53737055d9!8m2!3d35.1717252!4d33.3557162!10e5!16s%2Fm%2F02q6f3d?hl=ja&entry=ttu&g_ep=EgoyMDI1MDMwNC4wIKXMDSoASAFQAw%3D%3D',
 		latlon : [35.1718968816282, 33.3555528500832]
 	},
@@ -1029,7 +1029,7 @@
 		name3 : '(あれくさんどりあこくりつはくぶつかん)',
 		img : 'EG-アレクサンドリア国立博物館.jpg',
 		dsp : 'アレクサンドリア国立博物館は2003年に開館したエジプトのアレクサンドリアにある博物館です。場所は地中海に面しておりローマ帝国との接点にもなり，重要な地理的環境でした。博物館内部は３つのセクションに分かれており，ミイラ等が展示されているファラオに関わる展示，ヘレニズム時代とローマ時代の遺物に関わる展示，古代エジプトに関わる展示になっています。',
-		link : 'http://www.alexandria.gov.eg/services/tourism/alextourism/museums/alexmusuem.html',
+		link : 'http://egymonuments.gov.eg/en/museums/alexandria-national-museum',
 		link2 : 'https://www.google.co.jp/maps/place/%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AA%E3%82%A2%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8/@31.2006922,29.9132198,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICx-eXX0wE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAC9h4nrpBBkicjbGFy-Bchb1v5vhjdsZ-iZ0yR-pEcWxh9AFnCN8QqSrclTT_-QHc4xtRWHHge5jjI83_nzSXNmxUPMMoioDRCVqSjpRiyQnukhxo4cNJZb7nPczcJbUmwk1UQLj-vdxDQ%3Dw152-h86-k-no!7i3264!8i1836!4m7!3m6!1s0x14f5c38efd4b015d:0xa2ebaf38ebb3039b!8m2!3d31.2007415!4d29.9131977!10e5!16s%2Fm%2F04n2r_v?hl=ja&entry=ttu&g_ep=EgoyMDI1MDcyMy4wIKXMDSoASAFQAw%3D%3D',
 		latlon : [31.2006884656772, 29.9132248870871]
 	},
@@ -1227,7 +1227,7 @@
 		name3 : '',
 		img : 'TW-Kokyu.jpg',
 		dsp : '国立故宮博物院は，中華民国（台湾）の台北市にある博物館で，中国の清朝時代の美術品を中心に多数の展示を行っています。元々は国立北平故宮博物院（現在の北京故宮博物院）にあった所蔵品が中華人民共和国北京市と中華民国台北市ならびに一部は南京博物院に分散して展示されています。国立故宮博物院には，仏像，香炉，象牙彫刻，珊瑚彫刻，壺，陶磁器，青銅水差し，ガラス工芸，水墨画，巻物絵，硯，筆，印等の芸術性の高い世界レベルの展示が盛り沢山ですが，翡翠の白い部分と色のついた部分を実物に併せて彫刻した翠玉白菜や肉形石等が一般の見学者には親しみがあり有名です。',
-		link : 'https://www.npm.gov.tw/zh-TW/',
+		link : 'https://www.npm.gov.tw/',
 		link2 : 'https://www.google.co.jp/maps/place/%E5%9B%BD%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2/@25.1023554,121.5484925,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipOFt3iY-s4FKSgjj7oV_4CdZxMtHCv70QfHT9EI!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipOFt3iY-s4FKSgjj7oV_4CdZxMtHCv70QfHT9EI%3Dw114-h86-k-no!7i4032!8i3024!4m7!3m6!1s0x3442ac3acd404a7d:0x5d6d7018397a09c1!8m2!3d25.1023554!4d121.5484925!10e5!16zL20vMGhod2w?hl=ja&entry=ttu',
 		latlon : [25.1016173802081, 121.548879743584]
 	},
@@ -1534,9 +1534,9 @@
 		name2 : '（きほういん しゅうしゅうかん）',
 		name3 : '',
 		img : 'JP-喜宝院蒐集館.jpg',
-		dsp : '喜宝院蒐集館は，沖縄県八重山郡竹富町竹富にある博物館で，日本最南端のお寺である喜宝院に設置された私設博物館です。館内には，古銭，古紙幣，軍用手票等の収集物が展示されていて，特に当時の藁算の現物が展示されている点で非常に価値が高くなっています。ただ，残念ながら現在は閉館していると思われます。',
+		dsp : '喜宝院蒐集館は，沖縄県八重山郡竹富町竹富にある博物館で，日本最南端のお寺である喜宝院に設置された私設博物館です。館内には，古銭，古紙幣，軍用手票等の収集物が展示されていて，特に当時の藁算の現物が展示されている点で非常に価値が高くなっています。',
 		link : 'https://infinity-yaeyama.okinawa/spot/kihoin',
-		link2 : 'https://www.google.co.jp/maps/place/%E5%96%9C%E5%AE%9D%E9%99%A2%E8%92%90%E9%9B%86%E9%A4%A8/@24.3316799,124.0842256,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipN-e6aRm5ULg91lso4es0jQn0XidQT4BxE-AvB6!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipN-e6aRm5ULg91lso4es0jQn0XidQT4BxE-AvB6%3Dw114-h86-k-no!7i4032!8i3024!4m7!3m6!1s0x346075c99a1ed02d:0x53bbbd250c46ebfd!8m2!3d24.3316799!4d124.0842256!10e5!16s%2Fg%2F1v82zv4b?hl=ja&entry=ttu',
+		link2 : 'https://ja.wikipedia.org/wiki/%E5%96%9C%E5%AE%9D%E9%99%A2',
 		latlon : [24.3316947440456, 124.084118739732]
 	},
 	{
